@@ -1,5 +1,52 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+* {
+    box-sizing: border-box;
+    font-family: 'cardo', sans-serif;
+}
+
+.the-card {
+    width: 370px;
+    background-color: white;
+    margin: 0 auto;
+    border-radius: 10px;
+    height: 500px;
+}
+
+.card-icon {
+    font-size: 100px;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.top-icon {
+    padding-left: 15px;
+    height: 100px;
+}
+
+.card-number {
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 150px;
+}
+
+.bottom-icon {
+    padding-right: 15px;
+    height: 100px;
+    flex-direction: column;
+    align-items: flex-end;
+    transform: rotateX(3.142rad);
+}
+
+.the-card.heart .card-icon,
+.the-card.diamond .card-icon {
+    color: red;
+}
+
+.the-card.spade .card-icon,
+.the-card.club .card-icon {
+    color: black;
 }
